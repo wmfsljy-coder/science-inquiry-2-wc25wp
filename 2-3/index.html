@@ -50,7 +50,7 @@
         <section class="scene" data-title="얼음이 곧바로 수증기로">
           <div class="story"><div class="who">❄️</div><div class="say"><span class="name">식품 연구소장</span>“물은 온도와 압력에 따라 얼음·물·수증기가 돼. 압력을 아주 낮추면 얼음이 녹지 않고 곧바로 수증기가 되는 <b><span data-view="law:승화 (화학)">승화</span></b>가 일어나지. 딸기를 얼린 채로(<b>−10 °C 이하</b>) 얼음을 승화시킬 수 있는 온도와 압력을 찾아 줘.”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="a-c-ph" width="900" height="340"></canvas></div>
+            <div data-kind="model calc" class="canvas-wrap studio"><canvas id="a-c-ph" width="900" height="340"></canvas></div>
             <div class="sim-side">
               <div class="readout" id="a-ph-read"></div>
               <div style="display:flex;flex-direction:column;gap:14px">
@@ -107,6 +107,15 @@
           <div class="stage-card" style="padding:6px 0 4px;margin-top:16px"><div id="wk1"></div></div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+<ul>
+<li><b>모형에서는</b> 온도와 압력 두 값만 정하면 상평형 그림에서 얼음·물·수증기 가운데 어느 상태인지 바로 정해집니다. <b>실제로는</b> 건조실 안의 압력과 딸기 속 온도가 곳곳에서 다르고, 얼음이 승화하면서 열을 빼앗아 가기 때문에 선반을 데워 열을 계속 넣어 주어야 건조가 이어집니다.</li>
+<li><b>모형에서는</b> 딸기 속 물을 순수한 얼음처럼 다룹니다. <b>실제로는</b> 딸기 속 물에 당과 산이 녹아 있어 0 °C보다 낮은 온도에서 얼기 시작하고, 일부 물은 얼지 않고 남아서 마지막에 그 물을 빼내는 단계를 따로 둡니다.</li>
+<li><b>모형에서는</b> 비타민 C가 남는 비율과 부피를 온도·시간으로 정한 식으로 계산하고, 동결 건조는 92%·95%·24시간으로 고정했습니다. <b>실제로는</b> 딸기 품종, 조각 크기, 얼리는 빠르기에 따라 결과와 건조 시간이 크게 달라지고, 비타민 C를 재려면 적정 같은 화학 분석을 여러 번 해야 합니다.</li>
+<li><b>실제 실험에서는</b> 진공 펌프와 냉각 장치가 있어야 동결 건조를 할 수 있고, 압력계·온도계에도 오차가 있습니다. 학교에서는 주사기로 압력을 낮춰 미지근한 물이 끓는 모습을 보는 실험으로 압력과 상태 변화의 관계를 확인할 수 있습니다.</li>
+</ul>
+<p class="gap-src"><b>자료 출처</b> · 그림의 수치(비타민 C·부피·건조 시간)는 수업용으로 단순하게 정한 값입니다. 상평형 그림의 경계선은 물의 포화 수증기압을 나타내는 마그누스 형태의 근사식으로 그렸고, 삼중점(약 0.01 °C, 611 Pa)은 교과서 수록값입니다. 이 소단원의 실제 자료 카드: CelesTrak 위성 목록(SATCAT) — 국제 우주 정거장의 궤도 주기·원지점·근지점·궤도 기울기.</p>
+</details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다.</p>
     </section>
 
@@ -132,7 +141,7 @@
         <section class="scene" data-title="세 놀이기구의 그래프">
           <div class="story"><div class="who">📱</div><div class="say"><span class="name">물리 선생님</span>“스마트폰 가속도 센서는 몸이 느끼는 무게를 ‘g’로 알려 줘요. 가만히 서 있으면 1 g, 몸이 두 배로 무겁게 느껴지면 2 g 이지요. 세 놀이기구의 기록을 <b>모두</b> 살펴보고, 자이로드롭에서 센서가 <b>거의 0 g</b>를 가리킨 구간이 무엇을 뜻하는지 생각해 보세요. 실제 앱(예: phyphox)으로 잴 때는 ‘중력 포함’ 가속도 모드를 고르세요.”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="b-c-acc" width="900" height="330"></canvas></div>
+            <div data-kind="model" data-kind-pos="bl" class="canvas-wrap studio"><canvas id="b-c-acc" width="900" height="330"></canvas></div>
             <div class="controls">
               <div class="ctrl-group" style="flex:1 1 100%">
                 <div class="ctrl-label">놀이기구</div>
@@ -149,7 +158,7 @@
         <section class="scene" data-title="안전한 루프 설계">
           <div class="story"><div class="who">🌀</div><div class="say"><span class="name">놀이기구 설계자 (인터뷰)</span>“루프 꼭대기에서는 몸이 좌석 쪽으로 <b>0.3 g 이상</b> 눌려야 안정감이 있고, 루프 바닥에서는 <b>5 g를 넘으면</b> 위험해요. 꼭대기 속력과 루프 크기, 모양을 정해 두 조건을 모두 맞춰 보세요. 둥근 루프로도 될까요?”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="b-c-loop" width="900" height="340"></canvas></div>
+            <div data-kind="model calc" data-kind-pos="br" class="canvas-wrap studio"><canvas id="b-c-loop" width="900" height="340"></canvas></div>
             <div class="sim-side">
               <div class="readout" id="b-loop-read"></div>
               <div style="display:flex;flex-direction:column;gap:14px">
@@ -191,6 +200,15 @@
           <div class="stage-card" style="padding:6px 0 4px;margin-top:16px"><div id="wk2"></div></div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+<ul>
+<li><b>모형의</b> 가속도 그래프는 세 놀이기구의 특징을 보이려고 식으로 만든 모양입니다. <b>실제</b> 스마트폰 기록에는 기구의 떨림과 잡음이 많이 섞이고, 폰을 어느 방향으로 얼마나 단단히 고정했는지에 따라 값이 달라져 그래프가 이렇게 매끈하지 않습니다.</li>
+<li><b>모형에서는</b> 마찰과 공기 저항이 없다고 보고(역학적 에너지 보존), 열차와 사람을 한 점으로 보고 계산합니다. <b>실제로는</b> 열차가 달리며 에너지를 조금씩 잃고, 열차가 길어서 맨 앞 칸과 맨 뒤 칸이 루프에서 받는 힘이 서로 다릅니다.</li>
+<li><b>모형의</b> 물방울 루프는 바닥의 곡률 반지름이 꼭대기의 3배, 높이가 꼭대기 반지름의 2.5배라고 단순하게 정했고, 0.3 g·5 g 기준도 수업용으로 정한 값입니다. <b>실제</b> 루프는 곡률이 조금씩 바뀌는 곡선으로 설계하고, 안전 기준은 힘이 걸리는 방향과 지속 시간까지 함께 따집니다.</li>
+<li><b>실제 실험에서는</b> 스마트폰 센서가 정해진 간격으로 값을 읽기 때문에 부딪치는 순간처럼 아주 짧은 충격은 최댓값을 놓칠 수 있고, 센서가 잴 수 있는 범위를 넘는 큰 값은 잘려서 기록될 수 있습니다. 같은 기구를 여러 번 타며 재어 비교하는 것이 좋습니다.</li>
+</ul>
+<p class="gap-src"><b>자료 출처</b> · 그래프와 루프의 수치는 수업용으로 단순하게 정한 값이며 실제 측정 기록이 아닙니다. 바탕 개념: 2022 개정 교육과정 과학탐구실험 교과서의 원운동과 가속도 측정. 측정 앱의 예: phyphox.</p>
+</details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다.</p>
     </section>
 
@@ -215,7 +233,7 @@
         <section class="scene" data-title="건물마다의 박자">
           <div class="story"><div class="who">🎵</div><div class="say"><span class="name">구조 공학자</span>“건물은 저마다 좌우로 한 번 흔들리는 데 걸리는 시간, <b>고유 주기</b>가 있어요(대략 층수 × 0.1 초). 이번 지진은 땅이 약 <b>0.5 초</b>마다 한 번씩 흔들렸습니다. 층수를 바꿔 가며, 이 지진에 <b>가장 크게 흔들리는 건물</b>을 찾아보세요.”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="c-c-res" width="900" height="340"></canvas></div>
+            <div data-kind="model calc" class="canvas-wrap studio"><canvas id="c-c-res" width="900" height="340"></canvas></div>
             <div class="sim-side">
               <div class="readout" id="c-res-read"></div>
               <div style="display:flex;flex-direction:column;gap:14px">
@@ -236,7 +254,7 @@
           <div class="story"><div class="who">🏫</div><div class="say"><span class="name">조사단장</span>“우리 학교 본관도 5층이에요. 세 가지 기술을 켜고 꺼 보며, 꼭대기 층이 받는 흔들림이 건물이 견디는 힘보다 작아지게 해 주세요. 비용을 생각해 필요한 것만 고르되, 적어도 <b>두 가지 기술</b>을 함께 써야 합니다.”</div></div>
           <figure class="hero-art"><img src="img/base-isolation.webp" alt="5층 학교 건물과 땅을 블록처럼 잘라 낸 모형. 앞면 단면에 교실 다섯 층이 보이고, 건물 바로 아래 지하에는 검은 고무와 철판을 겹겹이 쌓은 둥근 받침이 한 줄로 놓여 있다. 지하 벽과 둘레 흙 사이에는 좁은 틈이 있고, 그 아래로 흙층과 암반이 이어진다." width="900" height="900" loading="lazy"><figcaption><b>어떤 건물은 땅이 아니라 고무 위에 올라앉아 있습니다</b> 지진에 대비한 건물 가운데에는 건물과 기초 사이에 고무와 철판을 겹겹이 쌓은 받침을 넣은 것이 있습니다. 그림의 지하 단면에서 그 받침과, 건물이 옆으로 움직일 수 있게 비워 둔 틈을 찾아보세요. 이 받침 하나로 충분한지, 다른 기술과 어떻게 함께 써야 우리 학교가 버티는지는 아래 모형에서 직접 정해 보세요.</figcaption></figure>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="c-c-tech" width="900" height="600"></canvas></div>
+            <div data-kind="model" data-kind-pos="bl" class="canvas-wrap studio"><canvas id="c-c-tech" width="900" height="600"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">내진 — 기둥·벽 보강</div>
@@ -275,6 +293,15 @@
           <div class="stage-card" style="padding:6px 0 4px;margin-top:16px"><div id="wk3"></div></div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+<ul>
+<li><b>모형에서는</b> 건물을 한 방향으로만 흔들리는 진동체 하나(용수철에 달린 추 하나)로 보고, 고유 주기를 ‘층수 × 0.1 초’로 어림합니다. <b>실제</b> 건물은 여러 가지 모양으로 함께 흔들리고, 고유 주기도 구조 방식·재료·벽의 양·지반에 따라 달라집니다.</li>
+<li><b>모형의</b> 지진은 0.5 초마다 같은 크기로 계속 흔들리는 규칙적인 흔들림입니다. <b>실제</b> 지진동은 여러 주기가 섞여 있고 짧은 시간에 끝나서, 흔들림이 이 모형처럼 크게 쌓이지 않는 경우가 많습니다.</li>
+<li><b>모형에서는</b> 감쇠를 5%로 두고, 면진은 고유 주기를 2초로 늘리는 것, 제진은 감쇠를 키우는 것으로만 나타냅니다. <b>실제</b> 고무 받침과 댐퍼는 흔들림 크기에 따라 성능이 달라지고, 면진 건물은 옆으로 움직일 틈과 꾸준한 점검까지 함께 설계해야 합니다.</li>
+<li><b>실제 실험에서는</b> 종이나 빨대로 만든 건물 모형을 판 위에서 흔들 때 손으로 흔드는 박자와 세기가 일정하지 않고, 이음새가 점점 느슨해져 같은 조건으로 되풀이하기 어렵습니다. 그래서 박자를 메트로놈 등으로 맞추고 여러 번 재어 비교합니다.</li>
+</ul>
+<p class="gap-src"><b>자료 출처</b> · 그림의 수치(층수 × 0.1 초, 땅이 0.5 초마다 흔들림, 감쇠 5%, 땅의 흔들림 세기)는 수업용으로 단순하게 정한 값입니다. 이 소단원의 실제 자료 카드: 미국 지질조사국(USGS) 지진 목록 — 남한과 둘레 바다에서 1990~2025년 규모 2.5 이상으로 기록된 지진(세계 관측망 기준이라 작은 지진은 빠진 것이 많음), 기상청 발표 규모(국지 규모 ML) 2016년 경주 5.8, 2017년 포항 5.4.</p>
+</details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다.</p>
     </section>
 
@@ -350,6 +377,14 @@
           <div class="stage-card" style="padding:6px 0 4px;margin-top:16px"><div id="wk4"></div></div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+<ul>
+<li><b>모형에서는</b> 토종 생물과 뉴트리아 두 무리만 서로 영향을 주고, 한 해에 한 번 정해진 비율로 늘고 줄며, 포획률이 해마다 똑같다고 둡니다. <b>실제</b> 저수지에서는 다른 동식물, 날씨와 물 높이도 영향을 주고, 뉴트리아 수를 정확히 세기 어려워 흔적이나 포획 기록으로 어림합니다.</li>
+<li><b>모형의</b> 측정값은 장소마다 하나로 정해 둔 값입니다. <b>실제로는</b> 같은 장소도 시각·날씨·차량 수에 따라 값이 크게 바뀌고, 기준은 한 번 잰 값이 아니라 일정 시간의 평균(미세먼지는 24시간 평균, 소음은 일정 시간 동안의 평균 소음도)으로 판단하므로 여러 날 되풀이해 재야 합니다.</li>
+<li><b>실제 실험에서는</b> 간이 미세먼지 측정기가 빛이 흩어지는 정도로 먼지 양을 어림하기 때문에 습도가 높으면 값이 크게 나오는 등 오차가 있고, 소음 측정 앱도 스마트폰 마이크에 따라 몇 dB씩 다르게 읽힐 수 있습니다. 가까운 공식 측정소 값과 견주어 보고, 같은 기기로 같은 높이·거리에서 재어 비교합니다.</li>
+</ul>
+<p class="gap-src"><b>자료 출처</b> · 그림의 수치(개체수 모형의 늘고 주는 비율, 세 장소의 측정값)는 수업용으로 정한 값입니다. 판정 기준(미세먼지 PM2.5 35 ㎍/m³ 초과 ‘나쁨’, 도로변 낮 소음 65 dB)의 바탕: 환경부 미세먼지 예보 등급, 환경정책기본법의 소음 환경 기준. 이 소단원의 실제 자료 카드: 기상청 날씨누리 과거 관측 일별 자료, 창원(155) 2025년 12월 1일~2026년 2월 28일 날마다 평균 기온.</p>
+</details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다.</p>
     </section>
 
@@ -396,34 +431,34 @@
 </div>
 
 <button class="theme-toggle" id="themeToggle">라이트 모드</button>
-<script src="../assets/theme.js?v=c3418585"></script>
+<script src="../assets/theme.js?v=b0f7ed73"></script>
 <script src="../assets/scope.js?v=cecf172a"></script>
 <script src="../assets/kit.js?v=94e3bd47"></script>
 <script src="../assets/story.js?v=cd80882e"></script>
 <script src="../assets/quiz.js?v=d1e13494"></script>
-<script src="../assets/lab.js?v=5ab4e410"></script>
+<script src="../assets/lab.js?v=8e2a04e0"></script>
 <script src="../assets/share-config.js?v=645d418e"></script>
 <script src="../assets/share.js?v=8ebc37fa"></script>
 <script src="../assets/account.js?v=435378ac"></script>
-<script src="episodes.js"></script>
-<script src="worked.js"></script>
-<script src="handoff.js"></script>
-<script src="quiz-items.js"></script>
+<script src="episodes.js?v=c9c739ce"></script>
+<script src="worked.js?v=2b2f0c93"></script>
+<script src="handoff.js?v=2f0f34fa"></script>
+<script src="quiz-items.js?v=09fffbe5"></script>
 <script src="../assets/review.js?v=c07fe051"></script>
 <script src="../assets/peer.js?v=b6f0b008"></script>
 <script src="../assets/qboard.js?v=b3bb8d32"></script>
-<script src="lab-cases.js"></script>
+<script src="lab-cases.js?v=976061bc"></script>
 <script src="../assets/inquiry.js?v=405fc23c"></script>
-<script src="inquiry-items.js"></script>
+<script src="inquiry-items.js?v=5b68d8a8"></script>
 <script src="../assets/link.js?v=48d3d217"></script>
-<script src="data/satcat.js"></script>
-<script src="data/usgs-korea.js"></script>
-<script src="data/cw155.js"></script>
-<script src="real-cases.js"></script>
+<script src="data/satcat.js?v=1d49d1e4"></script>
+<script src="data/usgs-korea.js?v=b73067c8"></script>
+<script src="data/cw155.js?v=03f6a79b"></script>
+<script src="real-cases.js?v=9380b6a5"></script>
 <script src="../assets/precheck.js?v=6e00687c"></script>
-<script src="precheck-items.js"></script>
-<script src="try-items.js"></script>
-<script src="scale-items.js"></script>
+<script src="precheck-items.js?v=b83d074d"></script>
+<script src="try-items.js?v=1ea28fb3"></script>
+<script src="scale-items.js?v=4f0f5296"></script>
 <script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
 </body>
 </html>

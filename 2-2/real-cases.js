@@ -65,7 +65,7 @@ var SU = E.summer, WI = E.winter;
 function tot(a) { return a.reduce(function (s, r) { return s + r[1]; }, 0); }
 var TS = tot(SU), TW = tot(WI), PS = TS / Math.max(1, SU.length), PW = TW / Math.max(1, WI.length), RAT = PW ? PS / PW : 3;
 var AREA = Math.PI * 0.1 * 0.1, LIT = TS * AREA;       /* mm × m² = L */
-var SRC = "<small>출처: 유럽 중기예보센터 ERA5 재분석(Open-Meteo 과거 날씨 API) — 서울(북위 37.57°, 동경 126.98°)의 하루 기준 증발산량(FAO-56 ET0). 바깥의 짧은 풀밭이 하루 동안 증발·증산으로 잃는 물의 깊이(mm)로, 햇빛·바람이 적은 교실 안 화분은 이보다 덜 잃습니다. 여름 방학 " + SU.length + "일(2024-07-20~08-20), 겨울 방학 " + WI.length + "일(2024-12-24~2025-02-28). 사본은 data/et0-seoul.js.</small>";
+var SRC = "<small>출처: 유럽 중기예보센터 ERA5 재분석(Open-Meteo 과거 날씨 API) — 서울(북위 37.57°, 동경 126.98°)의 하루 기준 증발산량(FAO-56 ET0). 바깥의 짧은 풀밭이 하루 동안 증발·증산으로 잃는 물의 깊이(mm)로, 교실 안 화분은 이와 다를 수 있습니다(햇빛·바람이 적으면 덜 잃고, 난방으로 공기가 마르면 더 잃기도 합니다). 여름 방학 " + SU.length + "일(2024-07-20~08-20), 겨울 방학 " + WI.length + "일(2024-12-24~2025-02-28). 사본은 data/et0-seoul.js.</small>";
 function dko(d) { return (+d.slice(5, 7)) + "/" + (+d.slice(8, 10)); }
 
 function bars(H, ctx, W, CH, a, mx, col, label) {
@@ -87,6 +87,7 @@ window.sthLab({
   cases: [
   {
     id: "r1", sec: "02", tag: "실제 자료 · 증발산량", title: "여름 방학 동안 날아가는 물", short: "물탱크 크기",
+    kind: "obs calc",
     who: "🪴", name: "자동 급수 장치 팀",
     say: "“자동 급수 장치의 <b>물탱크</b>는 방학 내내 버틸 만큼 커야 해요. 2024년 여름 방학(" + SU.length + "일) 동안 서울에서 하루마다 날아간 물의 깊이(기준 증발산량)가 <b>실제 자료</b>로 있습니다. 모두 더해, 지름 20 cm 화분 하나가 잃을 수 있는 물이 <b>몇 L</b> 인지 구해 주세요.”",
     predict: {
