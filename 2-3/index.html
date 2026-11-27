@@ -49,6 +49,7 @@
 
         <section class="scene" data-title="얼음이 곧바로 수증기로">
           <div class="story"><div class="who">❄️</div><div class="say"><span class="name">식품 연구소장</span>“물은 온도와 압력에 따라 얼음·물·수증기가 돼. 압력을 아주 낮추면 얼음이 녹지 않고 곧바로 수증기가 되는 <b><span data-view="law:승화 (화학)">승화</span></b>가 일어나지. 딸기를 얼린 채로(<b>−10 °C 이하</b>) 얼음을 승화시킬 수 있는 온도와 압력을 찾아 줘.”</div></div>
+          <div class="pv" data-key="p1-2"><p class="pv-q">딸기를 더 차갑게 얼릴수록, 얼음이 승화하게 하려면 건조실 압력은 어떻게 해야 할까요?</p><button class="pv-o" data-why="단단히 언 얼음이 수증기로 더 잘 바뀔 것 같지만, 온도가 낮을수록 얼음에서 빠져나오려는 수증기의 압력(증기 압력)이 작아집니다. 그래서 더 낮은 압력이 되어야 승화합니다.">더 차가우면 승화가 쉬워져 압력을 덜 낮춰도 된다</button><button class="pv-o" data-why="상태가 바뀌는 조건은 온도와 압력이 함께 정합니다. 그래프의 경계선이 기울어 있듯, 온도가 달라지면 승화가 일어나는 압력도 달라집니다.">온도와 상관없이 승화가 일어나는 압력은 같다</button><button class="pv-o" data-ok>더 낮춰야 한다</button><p class="pv-a">얼음이 승화하는 압력의 경계(<b>얼음의 증기 압력</b>)는 온도가 낮을수록 낮아집니다. 그래서 딸기를 차갑게 얼려 둘수록 건조실 압력을 더 낮춰야 동결 건조가 됩니다.</p></div>
           <div class="stage-card">
             <div data-kind="model calc" class="canvas-wrap studio"><canvas id="a-c-ph" width="900" height="340"></canvas></div>
             <div class="sim-side">
@@ -72,6 +73,7 @@
 
         <section class="scene" data-title="열풍 건조와 동결 건조">
           <div class="story"><div class="who">⚖️</div><div class="say"><span class="name">우주 식량 심사관</span>“두 방법으로 말린 딸기를 비교해 봅시다. 우주 식량 합격 기준은 <b>비타민 C 80% 이상, 원래 부피 90% 이상</b>. 열풍 건조는 온도를 바꿔 가며 확인하고, 동결 건조와도 비교해 주세요.”</div></div>
+          <div class="pv" data-key="p1-3"><p class="pv-q">열풍 건조의 온도를 높이면, 마르는 시간과 딸기에 남는 비타민 C는 어떻게 될까요?</p><button class="pv-o" data-ok>빨리 마르지만, 남는 비타민 C는 줄어든다</button><button class="pv-o" data-why="뜨거운 시간이 짧아지는 것은 맞지만, 온도가 높을수록 비타민 C가 부서지는 빠르기가 훨씬 커집니다. 그래서 시간이 줄어도 남는 양은 줄어듭니다.">빨리 마르니 열을 받는 시간이 짧아, 남는 비타민 C는 오히려 늘어난다</button><button class="pv-o" data-why="비타민 C는 열에 약한 영양소라 온도가 높을수록 더 많이 부서집니다. 건조 온도는 시간뿐 아니라 식품의 영양에도 영향을 줍니다.">온도는 마르는 시간만 바꾸고, 비타민 C와는 관계없다</button><p class="pv-a">온도를 높이면 물이 빨리 증발해 시간은 줄지만, 열에 약한 <b>비타민 C</b>는 더 많이 부서집니다. 빠르기와 품질처럼 한쪽을 얻으면 다른 쪽을 잃는 관계를 따져 방법을 골라야 합니다.</p></div>
           <div class="stage-card">
             <div class="canvas-wrap studio"><canvas id="a-c-dry" width="900" height="320"></canvas></div>
             <div class="controls">
@@ -140,6 +142,7 @@
 
         <section class="scene" data-title="세 놀이기구의 그래프">
           <div class="story"><div class="who">📱</div><div class="say"><span class="name">물리 선생님</span>“스마트폰 가속도 센서는 몸이 느끼는 무게를 ‘g’로 알려 줘요. 가만히 서 있으면 1 g, 몸이 두 배로 무겁게 느껴지면 2 g 이지요. 세 놀이기구의 기록을 <b>모두</b> 살펴보고, 자이로드롭에서 센서가 <b>거의 0 g</b>를 가리킨 구간이 무엇을 뜻하는지 생각해 보세요. 실제 앱(예: phyphox)으로 잴 때는 ‘중력 포함’ 가속도 모드를 고르세요.”</div></div>
+          <div class="pv" data-key="p2-2"><p class="pv-q">롤러코스터가 골짜기(가장 낮은 곳)를 지나며 위로 휘어 올라갈 때, 스마트폰 센서는 어떤 값을 가리킬까요?</p><button class="pv-o" data-why="내려가는 느낌 때문에 가벼울 것 같지만, 골짜기에서는 열차가 위쪽으로 휘어 돌면서 좌석이 몸을 더 세게 밀어 올립니다. 그래서 몸은 더 무겁게 느낍니다.">아래로 내려온 뒤라 몸이 가벼워져 1 g보다 작다</button><button class="pv-o" data-ok>1 g보다 크다 — 몸이 더 무겁게 느껴진다</button><button class="pv-o" data-why="의자에 앉아 있어도 열차의 속력이나 방향이 바뀌면 좌석이 몸을 미는 힘이 달라집니다. 센서는 그 힘을 재므로 1 g에서 벗어납니다.">의자에 가만히 앉아 있으니 늘 1 g이다</button><p class="pv-a">센서는 좌석이 몸을 떠받치는 힘, 곧 몸이 느끼는 무게를 g로 나타냅니다(<b>겉보기 무게</b>). 골짜기처럼 위쪽으로 휘어 도는 곳에서는 좌석이 몸을 더 세게 밀어 1 g보다 큰 값이 나옵니다.</p></div>
           <div class="stage-card">
             <div data-kind="model" data-kind-pos="bl" class="canvas-wrap studio"><canvas id="b-c-acc" width="900" height="330"></canvas></div>
             <div class="controls">
@@ -157,6 +160,7 @@
 
         <section class="scene" data-title="안전한 루프 설계">
           <div class="story"><div class="who">🌀</div><div class="say"><span class="name">놀이기구 설계자 (인터뷰)</span>“루프 꼭대기에서는 몸이 좌석 쪽으로 <b>0.3 g 이상</b> 눌려야 안정감이 있고, 루프 바닥에서는 <b>5 g를 넘으면</b> 위험해요. 꼭대기 속력과 루프 크기, 모양을 정해 두 조건을 모두 맞춰 보세요. 둥근 루프로도 될까요?”</div></div>
+          <div class="pv" data-key="p2-3"><p class="pv-q">꼭대기 속력은 그대로 두고 루프의 반지름을 크게 하면, 꼭대기에서 몸이 좌석 쪽으로 눌리는 힘은 어떻게 될까요?</p><button class="pv-o" data-why="큰 루프가 더 짜릿해 보이지만, 같은 속력이면 반지름이 클수록 덜 급하게 휘어 돕니다. 원운동에 필요한 가속도(속력² ÷ 반지름)가 작아져 눌리는 힘도 줄어듭니다.">커진다 — 큰 루프일수록 더 세게 돈다</button><button class="pv-o" data-why="속력이 중요한 것은 맞지만, 얼마나 급하게 휘는지(반지름)도 함께 영향을 줍니다. 같은 속력이라도 반지름이 다르면 필요한 구심 가속도가 달라집니다.">그대로다 — 눌리는 힘은 속력만으로 정해진다</button><button class="pv-o" data-ok>작아진다 — 너무 크면 몸이 떠오를 수 있다</button><p class="pv-a">원을 따라 돌려면 원의 중심 쪽으로 <b>구심 가속도</b>(속력² ÷ 반지름)가 필요합니다. 같은 속력에서 반지름이 크면 구심 가속도가 작아, 꼭대기에서 좌석에 눌리는 힘이 줄어듭니다.</p></div>
           <div class="stage-card">
             <div data-kind="model calc" data-kind-pos="br" class="canvas-wrap studio"><canvas id="b-c-loop" width="900" height="340"></canvas></div>
             <div class="sim-side">
@@ -232,6 +236,7 @@
 
         <section class="scene" data-title="건물마다의 박자">
           <div class="story"><div class="who">🎵</div><div class="say"><span class="name">구조 공학자</span>“건물은 저마다 좌우로 한 번 흔들리는 데 걸리는 시간, <b>고유 주기</b>가 있어요(대략 층수 × 0.1 초). 이번 지진은 땅이 약 <b>0.5 초</b>마다 한 번씩 흔들렸습니다. 층수를 바꿔 가며, 이 지진에 <b>가장 크게 흔들리는 건물</b>을 찾아보세요.”</div></div>
+          <div class="pv" data-key="p3-2"><p class="pv-q">층수를 1층부터 12층까지 높여 가면, 이번 지진에 건물이 흔들리는 정도는 어떻게 변할까요?</p><button class="pv-o" data-ok>어느 층수에서 가장 크게 흔들리고, 그보다 낮거나 높으면 덜 흔들린다</button><button class="pv-o" data-why="높을수록 위태로워 보이지만, 흔들림이 얼마나 쌓이는지는 높이보다 건물의 흔들림 박자가 땅의 박자와 얼마나 맞는지에 달려 있습니다. 박자가 어긋난 높은 건물은 오히려 덜 흔들립니다.">높은 건물일수록 늘 더 크게 흔들린다</button><button class="pv-o" data-why="땅에 가까우면 흔들림을 그대로 받을 것 같지만, 아주 낮은 건물은 박자가 빨라 땅을 그대로 따라 움직일 뿐 흔들림이 크게 쌓이지 않습니다.">낮은 건물일수록 땅에 가까워 더 크게 흔들린다</button><p class="pv-a">건물마다 좌우로 한 번 흔들리는 데 걸리는 시간(<b>고유 주기</b>)이 있습니다. 이 박자가 땅이 흔들리는 박자와 가까울수록 흔들림이 쌓여 크게 커지는데, 이를 <b>공진</b>이라고 합니다.</p></div>
           <div class="stage-card">
             <div data-kind="model calc" class="canvas-wrap studio"><canvas id="c-c-res" width="900" height="340"></canvas></div>
             <div class="sim-side">
@@ -253,6 +258,7 @@
         <section class="scene" data-title="학교 건물 지키기">
           <div class="story"><div class="who">🏫</div><div class="say"><span class="name">조사단장</span>“우리 학교 본관도 5층이에요. 세 가지 기술을 켜고 꺼 보며, 꼭대기 층이 받는 흔들림이 건물이 견디는 힘보다 작아지게 해 주세요. 비용을 생각해 필요한 것만 고르되, 적어도 <b>두 가지 기술</b>을 함께 써야 합니다.”</div></div>
           <figure class="hero-art"><img src="img/base-isolation.webp" alt="5층 학교 건물과 땅을 블록처럼 잘라 낸 모형. 앞면 단면에 교실 다섯 층이 보이고, 건물 바로 아래 지하에는 검은 고무와 철판을 겹겹이 쌓은 둥근 받침이 한 줄로 놓여 있다. 지하 벽과 둘레 흙 사이에는 좁은 틈이 있고, 그 아래로 흙층과 암반이 이어진다." width="900" height="900" loading="lazy"><figcaption><b>어떤 건물은 땅이 아니라 고무 위에 올라앉아 있습니다</b> 지진에 대비한 건물 가운데에는 건물과 기초 사이에 고무와 철판을 겹겹이 쌓은 받침을 넣은 것이 있습니다. 그림의 지하 단면에서 그 받침과, 건물이 옆으로 움직일 수 있게 비워 둔 틈을 찾아보세요. 이 받침 하나로 충분한지, 다른 기술과 어떻게 함께 써야 우리 학교가 버티는지는 아래 모형에서 직접 정해 보세요.</figcaption></figure>
+          <div class="pv" data-key="p3-3"><p class="pv-q">건물 아래에 고무 받침을 넣는 면진 장치를 켜면, 꼭대기 층이 받는 흔들림은 어떻게 될까요?</p><button class="pv-o" data-why="받침이 말랑해 건물이 출렁일 것 같지만, 고무 받침은 땅의 빠른 흔들림이 건물로 덜 전해지게 떼어 놓습니다. 건물은 받침 위에서 통째로 천천히 움직이므로, 꼭대기 층이 받는 흔들림은 오히려 작아집니다.">건물이 땅에 단단히 붙어 있지 않아 더 크게 흔들린다</button><button class="pv-o" data-ok>크게 줄어든다</button><button class="pv-o" data-why="버티는 힘을 키우는 것은 기둥·벽을 보강하는 내진입니다. 면진은 흔들림 자체가 건물에 덜 전해지게 하는 기술입니다.">건물이 버티는 힘만 커질 뿐, 흔들림은 그대로다</button><p class="pv-a"><b>면진</b>은 건물과 땅 사이에 고무 받침을 넣어 건물이 한 번 흔들리는 시간(고유 주기)을 길게 늘립니다. 땅의 박자와 크게 어긋나 건물에 전해지는 흔들림이 크게 줄어듭니다.</p></div>
           <div class="stage-card">
             <div data-kind="model" data-kind-pos="bl" class="canvas-wrap studio"><canvas id="c-c-tech" width="900" height="600"></canvas></div>
             <div class="controls">
@@ -326,6 +332,7 @@
 
         <section class="scene" data-title="저수지의 뉴트리아">
           <div class="story"><div class="who">🦫</div><div class="say"><span class="name">생태 연구원</span>“저수지의 뉴트리아는 남아메리카가 원산지인 외래종이에요. 수를 조절하지 않으면 수초와 토종 생물이 크게 줄지요. 해마다 뉴트리아를 몇 %씩 포획해야, 10년 뒤 토종 생물이 <b>60% 이상</b> 남을까요? 포획에도 인력과 비용이 드니 <b>가장 낮은 포획률</b>을 찾아 주세요.”</div></div>
+          <div class="pv" data-key="p4-2"><p class="pv-q">해마다 뉴트리아를 조금(10%쯤)만 잡으면, 10년 동안 뉴트리아 수는 어떻게 될까요?</p><button class="pv-o" data-why="잡는 만큼 줄 것 같지만, 뉴트리아는 해마다 새끼를 많이 낳아 빠르게 불어납니다. 조금 잡는 정도로는 새로 늘어나는 수를 따라가지 못합니다.">해마다 잡으니 조금씩 줄어든다</button><button class="pv-o" data-why="서식지에 한계가 있는 것은 맞지만, 지금은 그 한계보다 훨씬 적은 수라 빠르게 늘어날 여지가 큽니다. 한계에 가까워져야 늘어나는 빠르기가 느려집니다.">잡든 안 잡든 저수지 크기가 정해져 있으니 지금 수 그대로다</button><button class="pv-o" data-ok>잡는데도 늘어난다</button><p class="pv-a">뉴트리아처럼 빠르게 번식하는 생물은 잡는 수가 해마다 새로 불어나는 수보다 적으면 계속 늘어납니다. 그래서 외래종 관리는 <b>개체수가 늘어나는 빠르기</b>를 따져 포획 계획을 세워야 합니다.</p></div>
           <div class="stage-card">
             <div class="canvas-wrap studio"><canvas id="d-c-eco" width="900" height="330"></canvas></div>
             <div class="sim-side">
@@ -431,7 +438,7 @@
 </div>
 
 <button class="theme-toggle" id="themeToggle">라이트 모드</button>
-<script src="../assets/theme.js?v=b0f7ed73"></script>
+<script src="../assets/theme.js?v=f0b96aff"></script>
 <script src="../assets/scope.js?v=cecf172a"></script>
 <script src="../assets/kit.js?v=94e3bd47"></script>
 <script src="../assets/story.js?v=cd80882e"></script>

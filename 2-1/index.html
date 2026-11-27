@@ -47,6 +47,7 @@
 
         <section class="scene" data-title="소리로 소리를 지우기">
           <div class="story"><div class="who">🎧</div><div class="say"><span class="name">음향 엔지니어 (기내 방송 인터뷰)</span>“헤드폰은 마이크로 들은 소음을 바탕으로 새 소리를 만들어 함께 들려줍니다. 새 소리의 <b>위상</b>(파동이 어느 단계에 있는지)과 <b>세기</b>를 조절해, 귀에 들리는 소리의 <b>진폭</b>을 원래 소음의 <b>10% 이하</b>로 줄여 보세요.”</div></div>
+          <div class="pv" data-key="p1-2"><p class="pv-q">만든 소리의 세기는 그대로 두고, 소음과의 위상차를 0°에서 점점 키우면 귀에 남는 소리는 어떻게 변할까요?</p><button class="pv-o" data-why="소리 두 개가 함께 나니 더 시끄러울 것 같지만, 파동은 겹칠 때 마루와 골이 만나면 서로 깎아 냅니다. 그래서 위상차에 따라 커지기도 하고 작아지기도 합니다.">소리를 하나 더 보태니 위상차와 상관없이 늘 원래 소음보다 커진다</button><button class="pv-o" data-ok>위상차가 커질수록 점점 작아진다</button><button class="pv-o" data-why="위상차는 두 파동의 마루가 얼마나 어긋나 있는지를 뜻합니다. 어긋난 정도에 따라 두 파동이 서로 보태 주기도 하고 깎아 내기도 하므로, 남는 소리의 크기가 달라집니다.">위상은 파동의 단계일 뿐 크기와는 상관없으니 그대로다</button><p class="pv-a">두 파동이 겹치면 각 지점에서 두 파동의 변위(높낮이)가 더해집니다(중첩). 마루와 골이 만나는 쪽으로 어긋날수록 두 파동이 서로 깎아 내 소리가 작아집니다(<b>상쇄 간섭</b>). 노이즈 캔슬링 헤드폰은 이 원리로 소음을 줄입니다.</p></div>
           <div class="stage-card">
             <div data-kind="model calc" class="canvas-wrap studio"><canvas id="a-c-wave" width="900" height="460"></canvas></div>
             <div class="sim-side">
@@ -72,6 +73,7 @@
         <section class="scene" data-title="말소리는 왜 들릴까">
           <div class="story"><div class="who">🗣️</div><div class="say"><span class="name">친구</span>“이상해. 엔진 소리는 거의 안 들리는데 승무원 안내 방송은 들려.”</div></div>
           <div class="story"><div class="who">🧭</div><div class="say"><span class="name">탐구 과제</span>헤드폰은 마이크로 소리를 듣고 새 소리를 만들기까지 <b>0.1 ms</b>(1만분의 1초)가 걸립니다. 소음의 진동수를 바꿔 가며, 소음을 <b>절반 이상 줄일 수 있는 가장 높은 진동수</b>를 찾아보세요.</div></div>
+          <div class="pv" data-key="p1-3"><p class="pv-q">헤드폰이 반대 소리를 만드는 데 늘 0.1 ms가 걸린다면, 소음의 진동수가 높아질수록 소음이 줄어드는 정도는 어떻게 될까요?</p><button class="pv-o" data-why="늦는 시간이 같으니 결과도 같을 것 같지만, 진동수가 높은 소리는 한 번 진동하는 시간(주기)이 짧습니다. 같은 0.1 ms라도 짧은 주기에 견주면 더 많이 어긋난 셈이라 잘 지워지지 않습니다.">진동수와 상관없이 똑같이 줄어든다</button><button class="pv-o" data-why="헤드폰을 쓰면 높은 소리도 작게 들리는데, 이것은 주로 귀덮개가 소리를 막아 주는 덕분입니다. 반대 소리로 지우는 방식은 늦는 시간 때문에 진동수가 높을수록 위상이 더 어긋나 효과가 떨어집니다.">진동수가 높을수록 더 많이 줄어든다</button><button class="pv-o" data-ok>진동수가 높을수록 덜 줄어든다(아주 높으면 오히려 커지기도 한다)</button><p class="pv-a">같은 시간만큼 늦어도 진동수가 높은 소리일수록 주기가 짧아 <b>위상이 더 많이 어긋납니다</b>. 그래서 반대 소리로 지우는 방식은 낮은 소리에 잘 통하고, 높은 소리일수록 덜 지워지며 너무 많이 어긋나면 오히려 보태질 수도 있습니다.</p></div>
           <div class="stage-card">
             <div data-kind="model calc" class="canvas-wrap studio"><canvas id="a-c-lag" width="900" height="380"></canvas></div>
             <div class="sim-side">
@@ -139,6 +141,7 @@
 
         <section class="scene" data-title="가습기를 몇 분 틀까">
           <div class="story"><div class="who">💧</div><div class="say"><span class="name">보건 선생님</span>“습도계로 재 보니 교실 습도가 25%예요. 건강에는 <b>40~60%</b>가 좋고, 60%를 넘으면 창문에 물이 맺혀 곰팡이가 생기기 쉬워요. 가습기 세기와 가동 시간을 바꿔 보며 <b>30분 안에</b> 40~60%에 이르게 해 주세요. 그리고 강하게 계속 틀어 두면 어떻게 되는지도 확인해 보세요.”</div></div>
+          <div class="pv" data-key="p2-2"><p class="pv-q">가습기를 같은 세기로 계속 틀어 두면, 교실 습도는 시간이 지나며 어떻게 변할까요?</p><button class="pv-o" data-ok>처음엔 빠르게 오르다가 점점 천천히 올라, 어느 값에 가까워진다</button><button class="pv-o" data-why="가습기가 내는 수증기 양이 일정하니 습도도 일정하게 오를 것 같지만, 교실은 완전히 막혀 있지 않습니다. 습도가 높아질수록 틈과 환기로 빠져나가는 수증기도 늘어, 들어오는 양과 나가는 양이 비슷해지면 더 오르지 않습니다.">같은 빠르기로 끝없이 올라 결국 100%가 된다</button><button class="pv-o" data-why="공기가 촉촉해질수록 습도가 더 잘 오를 것 같지만 실제로는 반대입니다. 습도가 높을수록 빠져나가는 수증기가 많아져, 오르는 빠르기가 점점 느려집니다.">처음엔 천천히 오르다가 시간이 지날수록 점점 빨리 오른다</button><p class="pv-a">가습기가 넣는 수증기와 교실 밖으로 빠져나가는 수증기가 비슷해지면 습도는 더 오르지 않고 거의 일정해집니다(들어오고 나가는 양의 <b>균형</b>). 그래서 알맞은 습도는 세기와 시간을 함께 정해야 맞출 수 있습니다.</p></div>
           <div class="stage-card">
             <div class="canvas-wrap studio"><canvas id="b-c-hum" width="900" height="420"></canvas></div>
             <div class="sim-side">
@@ -165,6 +168,7 @@
           <div class="story"><div class="who">🧺</div><div class="say"><span class="name">반장</span>“가습기 살 돈이 없으면 젖은 수건을 널면 되잖아!”</div></div>
           <div class="story"><div class="who">🧭</div><div class="say"><span class="name">탐구 과제</span>좋은 생각이지만 <b>가설</b>로 시험해 봐야 합니다. 수건 한 장은 한 시간에 물 약 50 g을 증발시킵니다. 창문을 닫은 채 한 시간 동안 습도를 <b>10%p 이상</b> 올리려면 수건이 적어도 몇 장 필요할까요? 가장 적은 수를 찾고, 환기하면 어떻게 되는지도 보세요.</div></div>
           <figure class="hero-art"><img src="img/wet-towel-classroom.webp" alt="겨울 교실을 블록처럼 잘라 낸 모형. 칠판과 창문이 있는 두 벽 사이에 책상과 의자가 놓여 있고, 가운데 빨래 건조대에 젖은 수건 여러 장이 걸려 물방울이 떨어진다. 벽에는 작은 습도계가 걸려 있고, 바닥 단면이 보인다." width="900" height="900" loading="lazy"><figcaption><b>교실 공기 속 물을 다 모아도 1 L 병 하나를 채우지 못합니다</b> 공기에 섞인 수증기는 눈에 보이지 않지만 무게가 있습니다. 20 °C 공기 1 m³는 수증기를 약 17 g까지 품을 수 있는데, 습도 25%인 교실 공기 180 m³에는 모두 합쳐 800 g쯤만 들어 있습니다. 젖은 수건에서 날아간 물이 이 숫자를 얼마나 바꿀 수 있는지 아래 모형에서 따져 보세요.</figcaption></figure>
+          <div class="pv" data-key="p2-3"><p class="pv-q">같은 수의 젖은 수건을 널고 창문을 20분마다 열어 환기하면, 한 시간 동안 오르는 습도는 창문을 닫아 두었을 때와 견주어 어떨까요?</p><button class="pv-o" data-why="바람이 불면 수건이 빨리 마르는 것은 맞습니다. 하지만 증발한 수증기의 일부가 창밖으로 빠져나가고 바깥의 건조한 공기가 들어와, 교실 습도는 덜 오릅니다.">바람이 통해 수건이 빨리 마르니 습도가 더 많이 오른다</button><button class="pv-o" data-ok>덜 오른다</button><button class="pv-o" data-why="증발한 물이 모두 교실 안에 머물러야 습도가 그만큼 오릅니다. 환기하면 수증기가 바깥 공기와 섞여 빠져나가므로 교실 습도에 보태지는 양이 줄어듭니다.">수건에서 증발하는 물의 양이 같으니 똑같이 오른다</button><p class="pv-a">습도는 증발한 물의 양뿐 아니라 그 수증기가 교실 안에 얼마나 머무는지에 따라 달라집니다. 그래서 가설을 시험할 때는 창문처럼 결과에 영향을 주는 조건을 같게 맞추어야 합니다(<b>변인 통제</b>).</p></div>
           <div class="stage-card">
             <div data-kind="model calc" class="canvas-wrap studio"><canvas id="b-c-towel" width="900" height="580"></canvas></div>
             <div class="sim-side">
@@ -258,7 +262,7 @@
 </div>
 
 <button class="theme-toggle" id="themeToggle">라이트 모드</button>
-<script src="../assets/theme.js?v=b0f7ed73"></script>
+<script src="../assets/theme.js?v=f0b96aff"></script>
 <script src="../assets/scope.js?v=cecf172a"></script>
 <script src="../assets/kit.js?v=94e3bd47"></script>
 <script src="../assets/story.js?v=cd80882e"></script>
