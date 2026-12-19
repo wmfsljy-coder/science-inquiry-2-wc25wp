@@ -533,3 +533,15 @@
     }
   };
 })();
+/* 수업용 기출 — 우리 학교 단원 화면(wmfsljy-coder.github.io)이면 허브의 exam-embed.js 가 '수준별 문제' 아래에 그 단원·소단원 기출을 붙인다
+   (선생님 2026-12-19 "각 소단원의 수준별 문제에 기출문제를 탑재해"). 어느 저장소·단원에 붙일지, 문항이 있는지는 그 파일이 정한다.
+   문항 그림·정답은 단원 저장소에 없고, 허브 기출 화면이 로그인한 명단 학생에게만 보낸다. 다른 주소(배포판·복사본)에서는 불러오지 않는다 */
+(function () {
+  function go() {
+    if (window.__sthExamEmbedTag || !document.getElementById("quiz") || location.hostname !== "wmfsljy-coder.github.io") return;
+    window.__sthExamEmbedTag = 1;
+    var s = document.createElement("script"); s.src = "https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/exam-embed.js"; s.async = true;
+    document.head.appendChild(s);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
+})();
